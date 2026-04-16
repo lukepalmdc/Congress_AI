@@ -1,0 +1,446 @@
+frame,attractiveness_score,party,district,win_margin_pct,total_funding,individual_itemized,individual_unitemized,pac_contributions,party_contributions,candidate_self_funding,disbursements,fec_cycle,name,is_black,gender
+Jimmy_Gomez.jpg,1.5559,Democrat,CA-34,11.28,2245652.6,1266305.38,,946153.34,,,2712396.48,2024.0,Jimmy Gomez,False,Male
+Kweisi_Mfume.jpg,1.5791,Democrat,MD-07,63.09,533861.78,177550.0,,352270.71,,,431365.07,2024.0,Kweisi Mfume,True,Unknown
+Sanford_Bishop.jpg,1.5866,Democrat,GA-02,12.66,1913894.21,642304.5,,1210600.0,,,1785249.9,2024.0,Sanford Bishop,True,Male
+Richard_Blumenthal.jpg,1.6074,Democrat,Sen. CT,23.32,9358056.76,4409385.4,,1607582.89,,,11061587.12,2022.0,Richard Blumenthal,False,Male
+Emanuel_Cleaver.jpg,1.6146,Democrat,MO-05,23.78,1385775.6,403404.44,,922892.3,,,1457206.59,2024.0,Emanuel Cleaver,True,Male
+Danny_Davis.jpg,1.6513,Democrat,IL-07,66.59,863135.13,330612.4,,448612.85,,,978044.57,2024.0,Danny Davis,True,Male
+Yvette_Clarke.jpg,1.6521,Democrat,NY-09,44.66,1108983.72,307008.47,,766923.12,,,1061633.75,2024.0,Yvette Clarke,True,Female
+Dwight_Evans.jpg,1.6623,Democrat,PA-03,100.0,976087.83,294346.89,,657156.17,,,1033566.16,2024.0,Dwight Evans,True,Male
+Clarence_Owens.jpg,1.6631,Republican,UT-04,33.21,1473808.21,713827.97,,399800.0,,,1545329.57,2024.0,Clarence Owens,False,Male
+Joe_Neguse.jpg,1.6656,Democrat,CO-02,39.42,2433594.3,1186050.73,,940749.54,,,2303536.95,2024.0,Joe Neguse,True,Male
+Glenn_Ivey.jpg,1.669,Democrat,MD-04,77.18,,,,,,,,,Glenn Ivey,True,Male
+Troy_Carter.jpg,1.6704,Democrat,LA-02,46.65,2042195.9,1085279.0,,936358.37,,,1898973.77,2024.0,Troy Carter,True,Male
+Daniel_Meuser.jpg,1.6749,Republican,PA-09,41.02,1816497.44,877268.22,,839150.95,,,1886701.0,2024.0,Daniel Meuser,False,Male
+Bennie_Thompson.jpg,1.6854,Democrat,MS-02,24.03,1245200.98,410854.65,,809372.45,,,1349946.31,2024.0,Bennie Thompson,True,Male
+Ted_Lieu.jpg,1.6975,Democrat,CA-36,37.44,2587897.61,1542845.63,,765125.0,,,2707281.69,2024.0,Ted Lieu,False,Male
+Juan_Vargas.jpg,1.6997,Democrat,CA-52,32.62,790624.65,210902.58,,575599.0,,,919328.33,2024.0,Juan Vargas,False,Male
+Michael_Cloud.jpg,1.7084,Republican,TX-27,32.09,798397.1,495844.3,,211850.0,,,943006.48,2024.0,Michael Cloud,False,Male
+John_Rutherford.jpg,1.7234,Republican,FL-05,26.15,897299.59,238019.12,,588800.0,,,965252.11,2024.0,John Rutherford,False,Male
+Jamie_Raskin.jpg,1.7292,Democrat,MD-08,56.34,4843711.39,2213755.75,,472572.52,,,2999506.79,2024.0,Jamie Raskin,False,Female
+Al_Green.jpg,1.733,Democrat,TX-09,100.0,392514.28,206349.73,,174514.23,,,439824.17,2024.0,Al Green,True,Male
+Alejandro_Padilla.jpg,1.7342,Democrat,Sen. CA,,12026093.21,8997067.46,,2284271.43,,,4572866.55,2022.0,Alejandro Padilla,False,Male
+Steven_Horsford.jpg,1.7354,Democrat,NV-04,8.09,5441412.69,2561039.29,,2541047.83,,,5497224.6,2024.0,Steven Horsford,True,Male
+Raja_Krishnamoorthi.jpg,1.741,Democrat,IL-08,14.11,10897838.27,7694794.02,,1159253.0,,,4973013.29,2024.0,Raja Krishnamoorthi,False,Male
+Cleo_Fields.jpg,1.7418,Democrat,LA-06,13.03,1245924.5,1093194.25,,126182.8,,,1208484.64,2024.0,Cleo Fields,True,Female
+James_Clyburn.jpg,1.7495,Democrat,SC-06,22.8,2222667.81,558590.28,,1467902.51,,,2678076.19,2024.0,James Clyburn,True,Male
+Jim_Costa.jpg,1.7542,Democrat,CA-21,5.15,1705407.96,686722.58,,1010513.42,,,1885604.27,2024.0,Jim Costa,False,Male
+David_Scott.jpg,1.757,Democrat,GA-13,43.67,1213689.84,75200.0,,1086300.01,,,1675775.09,2024.0,David Scott,True,Male
+Valerie_Foushee.jpg,1.7598,Democrat,NC-04,45.71,695097.87,226851.1,,352195.11,,,737113.53,2024.0,Valerie Foushee,True,Female
+Gregory_Meeks.jpg,1.7631,Democrat,NY-05,45.83,3048026.76,1081999.31,,1264818.53,,,2548056.09,2024.0,Gregory Meeks,True,Male
+Shri_Thanedar.jpg,1.7765,Democrat,MI-13,44.11,9660670.47,1027170.98,,274500.0,,,2873299.51,2024.0,Shri Thanedar,False,Female
+Gilbert_Cisneros.jpg,1.7833,Democrat,CA-31,19.46,359156.68,84491.0,,256150.0,,,287572.11,2026.0,Gilbert Cisneros,False,Male
+Maxwell_Frost.jpg,1.788,Democrat,FL-10,24.75,4065838.78,1755291.95,,378351.01,,,3308111.66,2024.0,Maxwell Frost,True,Male
+Jefferson_Van_Drew.jpg,1.7896,Republican,NJ-02,16.91,3233277.47,1740524.5,,441375.0,,,2950258.37,2024.0,Jefferson Van Drew,False,Male
+Bradley_Schneider.jpg,1.7901,Democrat,IL-10,19.96,3855356.96,2042441.65,,1597101.07,,,2993596.24,2024.0,Bradley Schneider,False,Male
+Sydney_Kamlager-Dove.jpg,1.7961,Democrat,CA-37,56.59,1061435.52,538250.0,,492328.14,,,1101316.72,2024.0,Sydney Kamlager-Dove,True,Male
+Kevin_Mullin.jpg,1.7994,Democrat,CA-15,46.19,808090.91,305572.36,,428005.79,,,778853.82,2024.0,Kevin Mullin,False,Male
+Marc_Veasey.jpg,1.8106,Democrat,TX-33,37.57,1878488.62,609986.32,,1254290.4,,,1678553.32,2024.0,Marc Veasey,True,Male
+Pramila_Jayapal.jpg,1.812,Democrat,WA-07,68.35,2824206.25,1655180.69,,420799.86,,,3181301.88,2024.0,Pramila Jayapal,False,Female
+Troy_Balderson.jpg,1.8149,Republican,OH-12,37.01,2127294.14,910016.9,,1178380.0,,,1524661.06,2024.0,Troy Balderson,False,Male
+Roger_Marshall.jpg,1.8227,Republican,Sen. KS,,0.0,0.0,,0.0,,,0.0,2020.0,Roger Marshall,False,Male
+Neal_Dunn.jpg,1.8278,Republican,FL-02,23.28,1648134.72,494111.0,,836807.0,,,1803682.97,2024.0,Neal Dunn,False,Male
+Robert_Scott.jpg,1.8345,Democrat,VA-03,,869636.81,351896.28,,483756.81,,,899213.42,2024.0,Robert Scott,True,Male
+Lauren_Underwood.jpg,1.839,Democrat,IL-14,10.21,4158558.79,2677212.81,,509056.16,,,3890542.92,2024.0,Lauren Underwood,True,Female
+Byron_Donalds.jpg,1.8396,Republican,FL-19,32.63,6600931.63,2195893.39,,682634.15,,,5598912.45,2024.0,Byron Donalds,False,Male
+Darin_LaHood.jpg,1.846,Republican,IL-16,100.0,3753031.58,840718.93,,2139954.83,,,2196437.36,2024.0,Darin LaHood,False,Female
+John_James.jpg,1.8484,Republican,MI-10,6.13,9546139.34,2205365.68,,1323180.0,,,9606963.87,2024.0,John James,False,Male
+Alma_Adams.jpg,1.8497,Democrat,NC-12,48.04,715498.2,164759.52,,516244.49,,,685531.13,2024.0,Alma Adams,True,Female
+Wesley_Hunt.jpg,1.8541,Republican,TX-38,25.5,2777569.46,648919.21,,418300.0,,,2065226.84,2024.0,Wesley Hunt,False,Male
+Tim_Scott.jpg,1.8563,Republican,Sen. SC,37.83,53977658.25,26542632.53,,4435123.15,,,36078979.9,2022.0,Tim Scott,False,Male
+Ritchie_Torres.jpg,1.8567,Democrat,NY-15,50.06,9208382.46,5785637.41,,842073.0,,,1674801.71,2024.0,Ritchie Torres,True,Male
+John_Thune.jpg,1.8583,Republican,Sen. SD,,13176738.8,5537096.53,,4242315.33,,,6877438.46,2022.0,John Thune,False,Male
+Maxine_Waters.jpg,1.8627,Democrat,CA-43,50.15,1119385.5,547196.0,,493977.43,,,1238561.44,2024.0,Maxine Waters,True,Female
+Ro_Khanna.jpg,1.8653,Democrat,CA-17,35.33,10570516.03,9482999.98,,2000.0,,,5149945.7,2024.0,Ro Khanna,False,Unknown
+Rosa_DeLauro.jpg,1.8678,Democrat,CT-03,19.34,1751634.69,719555.37,,867475.96,,,1639641.5,2024.0,Rosa DeLauro,False,Female
+Mark_Takano.jpg,1.8691,Democrat,CA-39,13.38,1289817.96,569297.84,,537500.0,,,1511853.8,2024.0,Mark Takano,False,Male
+Adriano_Espaillat.jpg,1.8707,Democrat,NY-13,60.35,1373169.59,976151.0,,364729.54,,,1075320.02,2024.0,Adriano Espaillat,False,Male
+Joyce_Beatty.jpg,1.8737,Democrat,OH-03,41.48,1820579.91,459287.5,,1321525.0,,,1265489.96,2024.0,Joyce Beatty,True,Female
+Terri_Sewell.jpg,1.8819,Democrat,AL-07,27.44,3036770.95,894692.69,,2063873.95,,,2462142.12,2024.0,Terri Sewell,True,Female
+Greg_Stanton.jpg,1.8839,Democrat,AZ-04,7.29,2796248.73,1829484.87,,806686.17,,,1813860.16,2024.0,Greg Stanton,False,Male
+James_(Jim)_Moylan.jpg,1.8845,Republican,GU-00,,288357.0,279917.0,,3500.0,,,285559.21,2024.0,James (Jim) Moylan,False,Male
+J._Correa.jpg,1.886,Democrat,CA-46,26.85,1385045.32,347481.45,,972558.66,,,1040325.62,2024.0,J. Correa,False,Unknown
+Lloyd_Smucker.jpg,1.887,Republican,PA-11,25.79,1827917.74,284808.3,,1052021.8,,,1803649.46,2024.0,Lloyd Smucker,False,Male
+Robin_Kelly.jpg,1.8952,Democrat,IL-02,35.12,1923741.97,596660.6,,1235556.11,,,1355795.73,2024.0,Robin Kelly,True,Male
+Steve_Cohen.jpg,1.8958,Democrat,TN-09,45.65,703466.48,117904.05,,509666.78,,,432301.02,2024.0,Steve Cohen,False,Male
+Henry_Johnson.jpg,1.8971,Democrat,GA-04,71.64,669938.25,92915.5,,531193.45,,,622047.45,2024.0,Henry Johnson,True,Male
+Donald_Davis.jpg,1.9056,Democrat,NC-01,1.68,6061265.18,3164178.62,,1843024.47,,,5808396.52,2024.0,Donald Davis,True,Male
+Gregory_Murphy.jpg,1.9063,Republican,NC-03,54.77,1939613.96,856402.61,,872700.0,,,1165664.54,2024.0,Gregory Murphy,False,Male
+Gary_Palmer.jpg,1.9129,Republican,AL-06,40.79,1728601.16,1042315.0,,596510.0,,,2021427.7,2024.0,Gary Palmer,False,Male
+Jim_Banks.jpg,1.9157,Republican,Sen. IN,,0.0,0.0,,0.0,,,0.0,2024.0,Jim Banks,False,Male
+Keith_Self.jpg,1.9161,Republican,TX-03,24.91,,,,,,,,,Keith Self,False,Male
+Bonnie_Watson_Coleman.jpg,1.9279,Democrat,NJ-12,24.76,955739.86,363658.0,,553917.65,,,985003.69,2024.0,Bonnie Watson Coleman,True,Female
+Frederica_Wilson.jpg,1.9297,Democrat,FL-24,36.48,488827.68,152484.47,,324360.08,,,566479.18,2024.0,Frederica Wilson,True,Female
+Joaquin_Castro.jpg,1.9298,Democrat,TX-20,100.0,689806.69,380204.4,,228417.0,,,713892.74,2024.0,Joaquin Castro,False,Unknown
+Ralph_Norman.jpg,1.93,Republican,SC-05,27.22,397514.59,134357.52,,230700.0,,,334453.7,2024.0,Ralph Norman,False,Male
+Marilyn_Strickland.jpg,1.9379,Democrat,WA-10,17.35,2067308.22,1075834.44,,905174.58,,,1944672.74,2024.0,Marilyn Strickland,True,Female
+Edward_Markey.jpg,1.9382,Democrat,Sen. MA,,14466754.06,8213325.48,,1406838.23,,,15051879.11,2020.0,Edward Markey,False,Male
+Ami_Bera.jpg,1.9404,Democrat,CA-06,15.24,1250010.96,395563.44,,783204.83,,,1111772.18,2024.0,Ami Bera,False,Female
+Paul_Tonko.jpg,1.9417,Democrat,NY-20,21.4,1547112.87,418602.98,,980817.51,,,1673736.28,2024.0,Paul Tonko,False,Male
+Mike_Rounds.jpg,1.943,Republican,Sen. SD,100.0,4809311.25,2150309.61,,2176307.4,,,3246188.28,2020.0,Mike Rounds,False,Male
+Mark_Alford.jpg,1.9577,Republican,MO-04,44.66,1304136.4,566511.77,,594938.83,,,1140337.86,2024.0,Mark Alford,False,Male
+Jodey_Arrington.jpg,1.9656,Republican,TX-19,70.39,3269201.47,538359.56,,1566090.7,,,2706336.29,2024.0,Jodey Arrington,False,Unknown
+Tim_Burchett.jpg,1.9717,Republican,TN-02,38.52,1238069.79,786087.7,,138816.8,,,1336137.46,2024.0,Tim Burchett,False,Male
+Cory_Booker.jpg,1.9801,Democrat,Sen. NJ,,16619139.05,7005907.53,,1265745.25,,,11579011.88,2020.0,Cory Booker,True,Male
+Mark_Amodei.jpg,1.9805,Republican,NV-02,18.98,1297832.06,675312.0,,551600.01,,,1216445.1,2024.0,Mark Amodei,False,Male
+Tom_Cole.jpg,1.9858,Republican,OK-04,36.98,5588752.02,2753247.66,,2496759.51,,,5023393.52,2024.0,Tom Cole,False,Male
+Jonathan_Jackson.jpg,1.9863,Democrat,IL-01,31.7,654094.58,299200.8,,347300.0,,,601509.69,2024.0,Jonathan Jackson,True,Male
+Debbie_Dingell.jpg,1.9916,Democrat,MI-06,27.02,1600750.13,398996.46,,992369.63,,,1655632.43,2024.0,Debbie Dingell,False,Female
+John_Curtis.jpg,1.9972,Republican,Sen. UT,,0.0,0.0,,0.0,,,0.0,2024.0,John Curtis,False,Male
+Martin_Heinrich.jpg,2.0024,Democrat,Sen. NM,0.0,13194914.8,7833892.53,,2821481.15,,,13530338.0,2024.0,Martin Heinrich,False,Male
+Jerrold_Nadler.jpg,2.0081,Democrat,NY-12,57.66,1189675.18,644727.22,,473380.0,,,1009847.3,2024.0,Jerrold Nadler,False,Male
+David_Kustoff.jpg,2.0141,Republican,TN-08,46.75,2498788.64,1052226.15,,1116370.42,,,1599321.82,2024.0,David Kustoff,False,Male
+John_Fetterman.jpg,2.018,Democrat,Sen. PA,,76336560.56,31062526.78,,810234.79,,,75709210.74,2022.0,John Fetterman,False,Male
+Kevin_Hern.jpg,2.018,Republican,OK-01,25.9,2709539.4,663456.44,,1520963.93,,,2253473.86,2024.0,Kevin Hern,False,Male
+Rich_McCormick.jpg,2.0194,Republican,GA-07,29.7,2277571.82,921882.32,,446100.0,,,1684550.99,2024.0,Rich McCormick,False,Male
+Zoe_Lofgren.jpg,2.0245,Democrat,CA-18,29.25,2327179.93,1214766.16,,686799.01,,,2498797.41,2024.0,Zoe Lofgren,False,Female
+Barry_Moore.jpg,2.0252,Republican,AL-01,56.95,1130187.3,630930.57,,389496.99,,,1467853.12,2024.0,Barry Moore,False,Male
+Robert_Wittman.jpg,2.0259,Republican,VA-01,12.8,2845017.73,1356807.91,,975367.0,,,2005527.71,2024.0,Robert Wittman,False,Male
+John_Moolenaar.jpg,2.0271,Republican,MI-02,33.45,2135244.82,1099839.64,,868674.76,,,1359471.38,2024.0,John Moolenaar,False,Male
+Marcy_Kaptur.jpg,2.0305,Democrat,OH-09,0.63,5063732.53,2318109.27,,1491799.47,,,4995852.91,2024.0,Marcy Kaptur,False,Female
+Joe_Wilson.jpg,2.0306,Republican,SC-02,19.33,880967.81,410584.0,,396750.0,,,1100949.7,2024.0,Joe Wilson,False,Male
+Stephen_Lynch.jpg,2.0307,Democrat,MA-08,38.92,710123.92,274570.0,,407500.0,,,976310.31,2024.0,Stephen Lynch,False,Male
+David_Schweikert.jpg,2.0328,Republican,AZ-01,3.81,4213494.89,1631555.1,,1568134.77,,,4216607.92,2024.0,David Schweikert,False,Male
+Hakeem_Jeffries.jpg,2.0348,Democrat,NY-08,46.93,22977197.34,7242167.89,,2639351.0,,,20238857.8,2024.0,Hakeem Jeffries,True,Male
+Mike_Thompson.jpg,2.0356,Democrat,CA-04,32.91,2434299.38,793904.9,,1493286.0,,,2852644.87,2024.0,Mike Thompson,False,Male
+Thomas_Tiffany.jpg,2.0366,Republican,WI-07,27.19,1248250.19,827329.19,,237744.0,,,1411979.97,2024.0,Thomas Tiffany,False,Male
+Ed_Case.jpg,2.0369,Democrat,HI-01,39.72,700463.15,141254.56,,546518.02,,,891335.38,2024.0,Ed Case,False,Male
+Dan_Sullivan.jpg,2.037,Republican,Sen. AK,0.0,10618921.23,6321538.98,,2462068.97,,,10145558.67,2020.0,Dan Sullivan,False,Male
+Rick_Scott.jpg,2.0433,Republican,Sen. FL,,46570583.9,4785186.77,,1220923.07,,,47232824.06,2024.0,Rick Scott,False,Male
+Jahana_Hayes.jpg,2.0492,Democrat,CT-05,4.17,4218172.13,2310382.4,,944391.23,,,4055864.16,2024.0,Jahana Hayes,True,Unknown
+Peter_Welch.jpg,2.0517,Democrat,Sen. VT,,291890.96,78295.06,,174832.75,,,2367156.2,2022.0,Peter Welch,False,Male
+Adam_Smith.jpg,2.052,Democrat,WA-09,33.72,1677915.88,899895.79,,714400.0,,,1701113.83,2024.0,Adam Smith,False,Male
+Josh_Gottheimer.jpg,2.055,Democrat,NJ-05,11.28,10246423.95,6569538.88,,1785140.01,,,2879879.11,2024.0,Josh Gottheimer,False,Male
+Glenn_Grothman.jpg,2.0561,Republican,WI-06,22.57,998213.83,591559.01,,256288.5,,,1013450.91,2024.0,Glenn Grothman,False,Male
+Rashida_Tlaib.jpg,2.0563,Democrat,MI-12,44.25,8473097.48,5436326.83,,93490.18,,,4446846.31,2024.0,Rashida Tlaib,False,Female
+Earl_Carter.jpg,2.0566,Republican,GA-01,,2597666.23,625413.84,,1583431.03,,,1396344.13,2024.0,Earl Carter,False,Male
+Gwen_Moore.jpg,2.0653,Democrat,WI-04,52.36,1356549.62,353733.91,,953512.21,,,1356652.33,2024.0,Gwen Moore,True,Female
+Harriet_Hageman.jpg,2.0656,Republican,WY-00,45.95,3070024.92,1152788.43,,343462.32,,,2461850.85,2024.0,Harriet Hageman,False,Female
+Troy_Nehls.jpg,2.0692,Republican,TX-22,24.25,896335.99,355214.33,,431271.47,,,999390.09,2024.0,Troy Nehls,False,Male
+Darren_Soto.jpg,2.07,Democrat,FL-09,12.55,2159165.71,708934.63,,1393146.36,,,2209327.97,2024.0,Darren Soto,False,Male
+Salud_Carbajal.jpg,2.0733,Democrat,CA-24,25.39,2037379.78,1200298.68,,765262.37,,,1497496.5,2024.0,Salud Carbajal,False,Female
+Warren_Davidson.jpg,2.0747,Republican,OH-08,25.62,1152789.42,354071.75,,697391.0,,,1095555.77,2024.0,Warren Davidson,False,Male
+Robert_Latta.jpg,2.0752,Republican,OH-05,35.02,1998121.54,638585.46,,1267150.0,,,2325877.9,2024.0,Robert Latta,False,Male
+Morgan_Luttrell.jpg,2.0781,Republican,TX-08,36.43,1868399.92,661003.69,,356105.18,,,1429651.02,2024.0,Morgan Luttrell,False,Male
+Tim_Walberg.jpg,2.0839,Republican,MI-05,32.92,1597811.15,662282.14,,800234.32,,,1751815.02,2024.0,Tim Walberg,False,Male
+Harold_Rogers.jpg,2.0869,Republican,KY-05,100.0,1063926.73,567762.6,,461200.0,,,805640.28,2024.0,Harold Rogers,False,Male
+Glenn_Thompson.jpg,2.0899,Republican,PA-15,42.93,2857767.11,1195808.08,,1496560.96,,,2419749.26,2024.0,Glenn Thompson,True,Male
+C._Franklin.jpg,2.098,Republican,FL-18,30.61,815897.15,356843.75,,439400.0,,,686777.37,2024.0,C. Franklin,False,Unknown
+James_Comer.jpg,2.098,Republican,KY-01,49.43,7650141.57,3062731.87,,805999.83,,,5518741.17,2024.0,James Comer,False,Male
+Jimmy_Panetta.jpg,2.0989,Democrat,CA-19,38.59,3357555.24,1469319.9,,1770648.82,,,1823326.52,2024.0,Jimmy Panetta,False,Male
+Steve_Daines.jpg,2.0995,Republican,Sen. MT,,33324339.95,15789534.33,,3930485.25,,,34075678.1,2020.0,Steve Daines,False,Male
+Jack_Bergman.jpg,2.1028,Republican,MI-01,21.23,2016388.02,430124.39,,713990.64,,,1915509.73,2024.0,Jack Bergman,False,Male
+Russ_Fulcher.jpg,2.1066,Republican,ID-01,43.43,637624.63,215935.41,,350950.0,,,626902.72,2024.0,Russ Fulcher,False,Male
+Dusty_Johnson.jpg,2.1073,Republican,SD-00,44.09,4377059.46,2325593.46,,1311730.8,,,1454148.22,2024.0,Dusty Johnson,False,Male
+William_Timmons.jpg,2.1074,Republican,SC-04,22.55,2312884.39,336661.83,,997350.0,,,2304783.22,2024.0,William Timmons,False,Male
+Pete_Stauber.jpg,2.1078,Republican,MN-08,16.09,2276284.45,1004722.62,,995980.8,,,2176224.23,2024.0,Pete Stauber,False,Male
+Rudy_Yakym.jpg,2.117,Republican,IN-02,28.13,3726754.51,976855.39,,730897.16,,,3265287.94,2024.0,Rudy Yakym,False,Male
+Don_Bacon.jpg,2.118,Republican,NE-02,1.85,6358739.35,3066148.56,,2194880.0,,,6174541.22,2024.0,Don Bacon,False,Male
+Ken_Calvert.jpg,2.1181,Republican,CA-41,3.38,8056905.14,4242013.2,,2154529.0,,,7864571.94,2024.0,Ken Calvert,False,Male
+H._Griffith.jpg,2.1194,Republican,VA-09,45.24,1005036.62,291399.5,,677850.0,,,1130384.19,2024.0,H. Griffith,False,Unknown
+Christopher_Smith.jpg,2.1218,Republican,NJ-04,35.73,838736.82,358749.5,,300025.0,,,701104.91,2024.0,Christopher Smith,False,Male
+Dan_Newhouse.jpg,2.1233,Republican,WA-04,5.97,2512738.99,932291.63,,1449320.04,,,2422532.6,2024.0,Dan Newhouse,False,Male
+Guy_Reschenthaler.jpg,2.124,Republican,PA-14,33.15,4357253.46,1228441.62,,1439200.0,,,4312667.98,2024.0,Guy Reschenthaler,False,Male
+Mark_Warner.jpg,2.1253,Democrat,Sen. VA,19.22,17406916.87,8920891.49,,3639034.0,,,17150515.21,2020.0,Mark Warner,False,Male
+John_Barrasso.jpg,2.1265,Republican,Sen. WY,25.03,10650613.14,4352241.93,,3755695.0,,,6879957.61,2024.0,John Barrasso,False,Male
+Vern_Buchanan.jpg,2.1279,Republican,FL-16,18.96,1824538.71,487133.75,,1234600.0,,,2158676.09,2024.0,Vern Buchanan,False,Male
+Aumua_Amata_Radewagen.jpg,2.1289,Republican,AS-00,,65150.37,39050.37,,25500.0,,,63788.13,2024.0,Aumua Amata Radewagen,False,Unknown
+Roger_Williams.jpg,2.1289,Republican,TX-25,100.0,1916400.0,240924.64,,599555.0,,,1715061.3,2024.0,Roger Williams,False,Male
+Michael_McCaul.jpg,2.1319,Republican,TX-10,29.6,3131114.63,1086625.37,,708750.0,,,3260803.34,2024.0,Michael McCaul,False,Male
+Donald_Beyer.jpg,2.1341,Democrat,VA-08,46.99,1948344.81,1013409.53,,797590.0,,,1988044.94,2024.0,Donald Beyer,False,Male
+Mary_Scanlon.jpg,2.1351,Democrat,PA-05,30.58,1532211.38,703110.13,,696680.57,,,1517047.05,2024.0,Mary Scanlon,False,Female
+Lloyd_Doggett.jpg,2.1441,Democrat,TX-37,50.64,1541302.79,653065.91,,450449.65,,,625765.33,2024.0,Lloyd Doggett,False,Male
+Robert_Aderholt.jpg,2.1459,Republican,AL-04,100.0,1499911.78,611923.93,,795500.0,,,1692460.67,2024.0,Robert Aderholt,False,Male
+Steve_Scalise.jpg,2.1469,Republican,LA-01,42.75,14732239.34,1692065.84,,187000.0,,,15253286.22,2024.0,Steve Scalise,False,Male
+David_Rouzer.jpg,2.1474,Republican,NC-07,17.19,1784469.61,722966.88,,1037550.0,,,1965223.57,2024.0,David Rouzer,False,Male
+Julia_Brownley.jpg,2.1477,Democrat,CA-26,12.11,1599723.3,715334.61,,756412.51,,,1006558.68,2024.0,Julia Brownley,False,Female
+Juan_Ciscomani.jpg,2.1493,Republican,AZ-06,2.51,7035782.04,3148285.71,,1940183.02,,,6853656.75,2024.0,Juan Ciscomani,False,Male
+Clay_Higgins.jpg,2.1498,Republican,LA-03,51.9,1029946.49,213544.6,,191400.0,,,732895.62,2024.0,Clay Higgins,False,Male
+Josh_Brecheen.jpg,2.1512,Republican,OK-02,52.73,335485.47,224791.0,,94500.0,,,338628.65,2024.0,Josh Brecheen,False,Male
+Charles_Schumer.jpg,2.1539,Democrat,Sen. NY,,41884544.6,32122614.46,,4079615.35,,,42679318.51,2022.0,Charles Schumer,False,Male
+Jasmine_Crockett.jpg,2.1565,Democrat,TX-30,69.78,3114949.74,972046.02,,719354.32,,,1656565.9,2024.0,Jasmine Crockett,True,Female
+Chellie_Pingree.jpg,2.1574,Democrat,ME-01,21.6,670959.02,242220.0,,331282.22,,,659556.13,2024.0,Chellie Pingree,False,Unknown
+Eleanor_Norton.jpg,2.1586,Democrat,DC-00,70.33,307917.0,73500.0,,157250.0,,,312252.49,2024.0,Eleanor Norton,False,Female
+Trent_Kelly.jpg,2.1589,Republican,MS-01,39.62,1281874.14,550905.0,,655195.09,,,998727.89,2024.0,Trent Kelly,False,Male
+Jeff_Merkley.jpg,2.1606,Democrat,Sen. OR,,11451040.82,5004768.49,,755250.63,,,8277385.37,2020.0,Jeff Merkley,False,Male
+David_Joyce.jpg,2.1627,Republican,OH-14,26.83,2505522.54,730676.41,,1580973.02,,,1592569.26,2024.0,David Joyce,False,Male
+Michael_Simpson.jpg,2.1635,Republican,ID-02,28.91,1555834.51,616505.16,,894800.0,,,1589029.24,2024.0,Michael Simpson,False,Male
+Mike_Quigley.jpg,2.1637,Democrat,IL-05,37.94,1093681.39,349275.56,,717487.5,,,1097958.34,2024.0,Mike Quigley,False,Male
+Stacey_Plaskett.jpg,2.1643,Democrat,VI-00,,680670.67,314268.0,,334670.41,,,716163.19,2024.0,Stacey Plaskett,True,Female
+Raphael_Warnock.jpg,2.165,Democrat,Sen. GA,,206593947.75,98860194.36,,2128484.49,,,223503096.73,2022.0,Raphael Warnock,True,Male
+Donald_Norcross.jpg,2.1653,Democrat,NJ-01,17.84,2200275.83,1046648.5,,1101975.0,,,1049735.64,2024.0,Donald Norcross,False,Male
+Charles_Grassley.jpg,2.1666,Republican,Sen. IA,,11131685.1,3903474.07,,3005773.59,,,11696415.95,2022.0,Charles Grassley,False,Male
+Thom_Tillis.jpg,2.1667,Republican,Sen. NC,,26718699.94,13513547.43,,5059103.39,,,26370205.81,2020.0,Thom Tillis,False,Male
+John_Joyce.jpg,2.1674,Republican,PA-13,48.4,2258417.8,269736.12,,1353624.45,,,1470449.02,2024.0,John Joyce,False,Male
+Greg_Landsman.jpg,2.1675,Democrat,OH-01,9.17,3719975.07,2350666.64,,941425.65,,,3607908.97,2024.0,Greg Landsman,False,Male
+Seth_Moulton.jpg,2.1704,Democrat,MA-06,48.11,2908225.26,1714501.96,,507400.0,,,1827201.45,2024.0,Seth Moulton,False,Male
+Derrick_Van_Orden.jpg,2.1709,Republican,WI-03,2.72,7658526.55,2800904.99,,1021185.0,,,7319385.43,2024.0,Derrick Van Orden,False,Male
+John_Hoeven.jpg,2.1719,Republican,Sen. ND,,4438836.55,1518270.42,,1977211.75,,,5766240.32,2022.0,John Hoeven,False,Male
+Robert_Garcia.jpg,2.1738,Democrat,CA-42,36.28,1352167.01,621633.21,,399600.0,,,1270301.2,2024.0,Robert Garcia,False,Male
+Rand_Paul.jpg,2.1745,Republican,Sen. KY,,28286112.06,10949235.78,,944512.46,,,23149602.07,2022.0,Rand Paul,False,Female
+Veronica_Escobar.jpg,2.177,Democrat,TX-16,19.08,1343214.49,662039.54,,653087.34,,,1474082.52,2024.0,Veronica Escobar,False,Female
+William_Keating.jpg,2.1776,Democrat,MA-09,12.49,681883.89,278271.24,,347975.0,,,877343.05,2024.0,William Keating,False,Male
+Lisa_Murkowski.jpg,2.1788,Republican,Sen. AK,,11296272.58,6270161.39,,3600831.99,,,10729705.22,2022.0,Lisa Murkowski,False,Female
+Mike_Carey.jpg,2.1826,Republican,OH-15,12.92,2699201.24,837706.07,,1563750.0,,,2616523.08,2024.0,Mike Carey,False,Male
+Paul_Gosar.jpg,2.1836,Republican,AZ-09,30.6,478477.68,356682.98,,34900.0,,,497470.48,2024.0,Paul Gosar,False,Male
+Michael_Crapo.jpg,2.1848,Republican,Sen. ID,32.09,7658794.89,2171597.07,,3337738.73,,,8138191.71,2022.0,Michael Crapo,False,Male
+Ron_Estes.jpg,2.1852,Republican,KS-04,30.1,2287999.66,389186.03,,1326524.13,,,2033296.41,2024.0,Ron Estes,False,Male
+Mike_Ezell.jpg,2.1923,Republican,MS-04,47.9,1227959.76,616342.62,,561841.98,,,1084766.62,2024.0,Mike Ezell,False,Male
+Barry_Loudermilk.jpg,2.1947,Republican,GA-11,34.62,861133.31,210187.0,,532800.0,,,958238.61,2024.0,Barry Loudermilk,False,Male
+John_Rose.jpg,2.1965,Republican,TN-06,36.0,1861461.35,1090079.99,,310723.83,,,1710030.03,2024.0,John Rose,False,Male
+Nancy_Pelosi.jpg,2.1979,Democrat,CA-11,62.07,10223363.88,4213520.42,,251518.53,,,11739026.18,2024.0,Nancy Pelosi,False,Female
+Andy_Biggs.jpg,2.1983,Republican,AZ-05,20.78,1383059.41,697359.77,,75985.2,,,1159653.7,2024.0,Andy Biggs,False,Male
+Adam_Schiff.jpg,2.199,Democrat,Sen. CA,,0.0,0.0,,0.0,,,0.0,2024.0,Adam Schiff,False,Male
+Tommy_Tuberville.jpg,2.199,Republican,Sen. AL,,9605815.13,6168170.18,,777079.11,,,9432335.29,2020.0,Tommy Tuberville,False,Male
+Ilhan_Omar.jpg,2.2005,Democrat,MN-05,50.35,8335875.08,4038892.68,,232667.24,,,8063370.6,2024.0,Ilhan Omar,True,Unknown
+Gary_Peters.jpg,2.2006,Democrat,Sen. MI,0.0,52466192.17,28482079.11,,4079631.33,,,50890960.2,2020.0,Gary Peters,False,Male
+Michael_Turner.jpg,2.2028,Republican,OH-10,18.42,1252813.43,642844.41,,575250.0,,,1393257.1,2024.0,Michael Turner,False,Male
+Pete_Aguilar.jpg,2.2031,Democrat,CA-33,17.63,5866371.81,2215334.34,,2514457.6,,,4797056.96,2024.0,Pete Aguilar,False,Male
+Charles_Fleischmann.jpg,2.2043,Republican,TN-03,38.16,1897639.52,1022041.7,,311250.0,,,654108.91,2024.0,Charles Fleischmann,False,Male
+Mitch_McConnell.jpg,2.2046,Republican,Sen. KY,,73952186.68,33964912.29,,4931730.57,,,67388725.75,2020.0,Mitch McConnell,False,Male
+Thomas_Suozzi.jpg,2.2092,Democrat,NY-03,3.39,9646883.39,5953088.42,,1863507.24,,,7675778.0,2024.0,Thomas Suozzi,False,Male
+Eric_Crawford.jpg,2.2109,Republican,AR-01,48.88,1098029.43,315335.0,,740193.96,,,889704.9,2024.0,Eric Crawford,False,Male
+John_Carter.jpg,2.2109,Republican,TX-31,28.86,1217908.23,625123.17,,551900.0,,,1587960.75,2024.0,John Carter,False,Male
+Randy_Feenstra.jpg,2.2118,Republican,IA-04,34.44,4301278.48,1505992.8,,1973315.07,,,4154572.67,2024.0,Randy Feenstra,False,Male
+Brad_Sherman.jpg,2.2148,Democrat,CA-32,32.4,2059587.35,1095342.44,,861549.01,,,1106415.26,2024.0,Brad Sherman,False,Male
+Ron_Johnson.jpg,2.216,Republican,Sen. WI,,36479852.13,17770632.29,,1744879.49,,,35762010.1,2022.0,Ron Johnson,False,Male
+Dan_Crenshaw.jpg,2.2193,Republican,TX-02,31.32,4138444.96,1540265.95,,840946.55,,,4806581.17,2024.0,Dan Crenshaw,False,Male
+James_Baird.jpg,2.2217,Republican,IN-04,33.9,618942.74,75695.7,,289600.0,,,745075.16,2024.0,James Baird,False,Male
+Richard_Durbin.jpg,2.2227,Democrat,Sen. IL,0.0,10539866.08,3868669.7,,2172761.25,,,10204830.13,2020.0,Richard Durbin,False,Male
+Joseph_Morelle.jpg,2.2229,Democrat,NY-25,20.54,2154064.87,438976.88,,1167377.69,,,1826735.78,2024.0,Joseph Morelle,False,Male
+Kevin_Cramer.jpg,2.2233,Republican,Sen. ND,0.0,6577477.15,2236587.57,,2322450.0,,,4421410.11,2024.0,Kevin Cramer,False,Male
+Cory_Mills.jpg,2.226,Republican,FL-07,13.05,1628886.82,512343.44,,258750.0,,,1614017.08,2024.0,Cory Mills,False,Male
+Andrew_Clyde.jpg,2.2277,Republican,GA-09,38.01,563056.1,365543.3,,126750.0,,,491877.34,2024.0,Andrew Clyde,False,Male
+Emilia_Sykes.jpg,2.2291,Democrat,OH-13,2.21,5332291.25,2641898.7,,1448543.48,,,5260289.76,2024.0,Emilia Sykes,True,Female
+August_Pfluger.jpg,2.2327,Republican,TX-11,100.0,3512299.49,654260.85,,883316.77,,,2764556.88,2024.0,August Pfluger,False,Male
+Roger_Wicker.jpg,2.2343,Republican,Sen. MS,,286732.42,123435.98,,119300.0,,,828009.14,2008.0,Roger Wicker,False,Male
+Jerry_Moran.jpg,2.2345,Republican,Sen. KS,100.0,7592063.04,1687794.45,,2994699.65,,,5405445.93,2022.0,Jerry Moran,False,Male
+Norma_Torres.jpg,2.2373,Democrat,CA-35,16.81,943001.82,143303.25,,790663.14,,,986941.94,2024.0,Norma Torres,False,Female
+Carlos_Gimenez.jpg,2.238,Republican,FL-28,29.13,1127145.82,335564.76,,344900.0,,,1270923.94,2024.0,Carlos Gimenez,False,Male
+Charles_(Chuck)_Edwards.jpg,2.238,Republican,NC-11,13.54,1442893.38,507986.0,,478000.0,,,1432022.21,2024.0,Charles (Chuck) Edwards,False,Male
+Summer_Lee.jpg,2.2424,Democrat,PA-12,12.82,2959031.02,1910937.74,,330384.99,,,1971818.87,2024.0,Summer Lee,True,Unknown
+Ted_Budd.jpg,2.2437,Republican,Sen. NC,,0.0,0.0,,0.0,,,0.0,2022.0,Ted Budd,False,Male
+Brett_Guthrie.jpg,2.2461,Republican,KY-02,46.2,3849228.99,955492.82,,2842787.93,,,5461907.55,2024.0,Brett Guthrie,False,Male
+Steve_Womack.jpg,2.2469,Republican,AR-03,32.03,2474937.89,1007079.45,,1227581.58,,,2703359.12,2024.0,Steve Womack,False,Male
+Thomas_Massie.jpg,2.2469,Republican,KY-04,100.0,1349141.6,849586.51,,214900.0,,,690223.02,2024.0,Thomas Massie,False,Male
+J._Hill.jpg,2.2472,Republican,AR-02,17.87,3802050.59,1710343.07,,1690250.0,,,3306363.41,2024.0,J. Hill,False,Unknown
+Angus_King.jpg,2.2496,Independent,Sen. ME,,5837249.43,3317410.52,,1638310.99,,,5984203.3,2024.0,Angus King,False,Male
+Darrell_Issa.jpg,2.2499,Republican,CA-48,18.59,1782412.46,548226.03,,582153.72,,,755386.07,2024.0,Darrell Issa,False,Male
+John_Garamendi.jpg,2.2526,Democrat,CA-08,47.94,1113065.76,525718.57,,561350.0,,,969795.57,2024.0,John Garamendi,False,Male
+James_Himes.jpg,2.254,Democrat,CT-04,23.72,2120398.15,821093.96,,1034000.0,,,1672878.49,2024.0,James Himes,False,Male
+John_Boozman.jpg,2.2552,Republican,Sen. AR,,7768917.97,3357478.16,,3422398.19,,,7335378.82,2022.0,John Boozman,False,Male
+Daniel_Webster.jpg,2.2558,Republican,FL-11,20.75,1019865.25,490421.1,,370800.0,,,1147708.53,2024.0,Daniel Webster,False,Male
+Mike_Collins.jpg,2.256,Republican,GA-10,26.1,1713411.61,537044.06,,371350.0,,,1313288.15,2024.0,Mike Collins,False,Male
+Gabriel_(Gabe)_Vasquez.jpg,2.2568,Democrat,NM-02,4.16,7040626.0,4340985.72,,1318450.12,,,7024317.6,2024.0,Gabriel (Gabe) Vasquez,False,Male
+Richard_Neal.jpg,2.2573,Democrat,MA-01,23.32,3285602.29,748405.0,,2417922.31,,,2881822.83,2024.0,Richard Neal,False,Male
+Mark_DeSaulnier.jpg,2.2602,Democrat,CA-10,32.95,664974.75,249377.65,,377249.0,,,611351.83,2024.0,Mark DeSaulnier,False,Male
+Mike_Bost.jpg,2.2615,Republican,IL-12,48.39,3157655.8,1310492.73,,1581352.62,,,3195230.92,2024.0,Mike Bost,False,Male
+Sam_Graves.jpg,2.2657,Republican,MO-06,43.77,2787183.53,817221.0,,1761739.68,,,1752968.85,2024.0,Sam Graves,False,Male
+Mike_Kelly.jpg,2.2659,Republican,PA-16,27.31,1670916.24,520398.84,,1125950.0,,,1527434.38,2024.0,Mike Kelly,False,Male
+Eric_Schmitt.jpg,2.2678,Republican,Sen. MO,18.88,6566085.82,4493947.64,,672143.0,,,6436848.26,2022.0,Eric Schmitt,False,Male
+Brian_Mast.jpg,2.2705,Republican,FL-21,23.65,3998823.63,1703607.49,,350250.0,,,4341119.59,2024.0,Brian Mast,False,Male
+Mark_Kelly.jpg,2.2711,Democrat,Sen. AZ,0.0,92771344.07,47574805.44,,1477485.09,,,92715992.35,2022.0,Mark Kelly,False,Male
+Sharice_Davids.jpg,2.2719,Democrat,KS-03,10.75,5977870.92,3309693.16,,1521190.16,,,5638238.37,2024.0,Sharice Davids,False,Female
+Vicente_Gonzalez.jpg,2.2735,Democrat,TX-34,2.58,3109468.0,1485557.23,,1509721.0,,,3131362.07,2024.0,Vicente Gonzalez,False,Male
+Frank_Pallone.jpg,2.2749,Democrat,NJ-06,15.73,3462887.15,1274857.5,,2058500.0,,,3077719.91,2024.0,Frank Pallone,False,Male
+John_Kennedy.jpg,2.275,Republican,Sen. LA,,41730211.01,21685851.46,,2055590.68,,,33043973.0,2022.0,John Kennedy,False,Male
+Kim_Schrier.jpg,2.2766,Democrat,WA-08,8.17,6530378.69,4517899.91,,1293826.91,,,5059145.56,2024.0,Kim Schrier,False,Female
+Suzan_DelBene.jpg,2.2769,Democrat,WA-01,26.32,3850571.4,1325453.31,,1805850.0,,,3466395.53,2024.0,Suzan DelBene,False,Female
+Eric_Burlison.jpg,2.28,Republican,MO-07,45.28,923026.09,294964.41,,426152.72,,,503233.8,2024.0,Eric Burlison,False,Male
+Jared_Moskowitz.jpg,2.2805,Democrat,FL-23,4.89,2358065.32,1295786.34,,571715.27,,,2091402.28,2024.0,Jared Moskowitz,False,Male
+Andy_Harris.jpg,2.2816,Republican,MD-01,22.03,1361364.4,671109.22,,488750.0,,,1419584.92,2024.0,Andy Harris,False,Male
+Tom_Emmer.jpg,2.2846,Republican,MN-06,25.07,8158685.41,1590117.3,,2524190.0,,,7115860.66,2024.0,Tom Emmer,False,Male
+Ben_Cline.jpg,2.2862,Republican,VA-06,28.37,1030467.03,463572.38,,489735.0,,,969485.9,2024.0,Ben Cline,False,Male
+John_Hickenlooper.jpg,2.2866,Democrat,Sen. CO,,44246118.41,25067941.16,,786813.4,,,42604035.39,2020.0,John Hickenlooper,False,Male
+Aaron_Bean.jpg,2.2871,Republican,FL-04,14.54,1738170.86,712402.24,,898500.0,,,1356314.59,2024.0,Aaron Bean,False,Male
+Mike_Flood.jpg,2.2877,Republican,NE-01,20.21,2005390.45,1002757.37,,908881.4,,,1791480.44,2024.0,Mike Flood,False,Male
+Bernard_Sanders.jpg,2.2885,Independent,Sen. VT,,36301484.01,10403076.38,,94133.06,,,33866717.24,2024.0,Bernard Sanders,False,Male
+Ron_Wyden.jpg,2.2908,Democrat,Sen. OR,,14051350.91,7958277.99,,3386528.04,,,14103717.0,2022.0,Ron Wyden,False,Male
+Raul_Ruiz.jpg,2.2911,Democrat,CA-25,12.51,2504794.87,1212346.62,,1106000.0,,,2388851.48,2024.0,Raul Ruiz,False,Male
+Sean_Casten.jpg,2.2932,Democrat,IL-06,8.42,3128625.05,1742644.32,,1002268.53,,,2488898.72,2024.0,Sean Casten,False,Male
+Brian_Babin.jpg,2.2997,Republican,TX-36,38.72,1192438.26,315760.37,,513690.09,,,1471175.0,2024.0,Brian Babin,False,Male
+Andrew_Garbarino.jpg,2.3034,Republican,NY-02,18.24,3863201.83,1013506.41,,2110400.0,,,2614677.34,2024.0,Andrew Garbarino,False,Male
+Ryan_Zinke.jpg,2.3036,Republican,MT-01,7.68,10117220.53,4220628.66,,1290717.56,,,9546737.64,2024.0,Ryan Zinke,False,Male
+Jared_Huffman.jpg,2.306,Democrat,CA-02,43.77,1014658.0,471502.9,,415645.64,,,958825.63,2024.0,Jared Huffman,False,Male
+Steny_Hoyer.jpg,2.306,Democrat,MD-05,35.75,1756898.25,435668.0,,1038000.0,,,1860120.14,2024.0,Steny Hoyer,False,Unknown
+W._Steube.jpg,2.307,Republican,FL-17,27.81,1735999.36,415011.72,,749000.0,,,1112116.54,2024.0,W. Steube,False,Unknown
+Jason_Crow.jpg,2.3076,Democrat,CO-06,20.52,2208412.11,1207201.72,,280830.0,,,2041403.94,2024.0,Jason Crow,False,Male
+Tom_McClintock.jpg,2.3096,Republican,CA-05,23.53,1171016.98,756662.72,,221140.18,,,1160351.97,2024.0,Tom McClintock,False,Male
+Ayanna_Pressley.jpg,2.312,Democrat,MA-07,66.35,1432055.24,748328.69,,136850.01,,,1636120.86,2024.0,Ayanna Pressley,True,Female
+Elizabeth_Warren.jpg,2.3128,Democrat,Sen. MA,,21088321.25,8693451.57,,67800.0,,,28730962.36,2024.0,Elizabeth Warren,False,Female
+Lindsey_Graham.jpg,2.316,Republican,Sen. SC,,112292175.5,54668844.97,,2942944.91,,,102195708.89,2020.0,Lindsey Graham,False,Female
+Timothy_Kaine.jpg,2.3165,Democrat,Sen. VA,,21950099.3,7249389.1,,2536729.54,,,21615742.96,2024.0,Timothy Kaine,False,Male
+Ronny_Jackson.jpg,2.3184,Republican,TX-13,100.0,6668890.94,2418821.56,,482784.94,,,3934218.28,2024.0,Ronny Jackson,False,Male
+Rick_Allen.jpg,2.3194,Republican,GA-12,20.64,1224020.6,592304.74,,594650.0,,,908308.25,2024.0,Rick Allen,False,Male
+James_Risch.jpg,2.3237,Republican,Sen. ID,0.0,3333896.94,1424763.96,,1331282.73,,,2284606.0,2020.0,James Risch,False,Male
+Ted_Cruz.jpg,2.3242,Republican,Sen. TX,14.23,107113865.62,49732002.72,,1567450.52,,,105485117.06,2024.0,Ted Cruz,False,Male
+Scott_Peters.jpg,2.3251,Democrat,CA-50,28.55,2292635.53,396005.99,,1300350.72,,,1876071.77,2024.0,Scott Peters,False,Male
+Mariannette_Miller-Meeks.jpg,2.3273,Republican,IA-01,0.19,5800753.74,1894647.83,,2340483.24,,,5755348.76,2024.0,Mariannette Miller-Meeks,False,Unknown
+Max_Miller.jpg,2.3277,Republican,OH-07,14.96,1989521.73,777427.51,,571316.57,,,1887691.12,2024.0,Max Miller,False,Male
+Brian_Fitzpatrick.jpg,2.3326,Republican,PA-01,12.81,6439520.45,2224536.49,,2640117.62,,,3476904.72,2024.0,Brian Fitzpatrick,False,Male
+Dan_Goldman.jpg,2.334,Democrat,NY-10,60.39,3659240.76,2546955.29,,292193.53,,,2764329.95,2024.0,Dan Goldman,False,Male
+Bill_Foster.jpg,2.3358,Democrat,IL-11,11.18,3282466.22,1801210.2,,1156151.0,,,2537016.89,2024.0,Bill Foster,False,Male
+Ann_Wagner.jpg,2.3413,Republican,MO-02,12.0,4328377.17,1818950.84,,1657759.83,,,2674627.26,2024.0,Ann Wagner,False,Female
+Lisa_Blunt_Rochester.jpg,2.3414,Democrat,Sen. DE,,1147244.55,333551.0,,465300.0,,,1729073.0,2024.0,Lisa Blunt Rochester,True,Female
+Scott_Fitzgerald.jpg,2.3434,Republican,WI-05,28.9,1329459.04,436164.78,,781700.0,,,884682.86,2024.0,Scott Fitzgerald,False,Male
+Dale_Strong.jpg,2.3438,Republican,AL-05,100.0,1301231.26,639249.0,,575750.0,,,691299.16,2024.0,Dale Strong,False,Male
+Bruce_Westerman.jpg,2.3446,Republican,AR-04,45.82,2736566.95,1061610.27,,1310140.58,,,1178557.57,2024.0,Bruce Westerman,False,Male
+Frank_Lucas.jpg,2.3452,Republican,OK-03,100.0,1725662.38,577089.2,,1120118.0,,,1287072.88,2024.0,Frank Lucas,False,Male
+Gus_Bilirakis.jpg,2.3468,Republican,FL-12,42.08,1804425.78,557440.4,,1081680.0,,,1826105.36,2024.0,Gus Bilirakis,False,Male
+Bill_Cassidy.jpg,2.3499,Republican,Sen. LA,,11472971.15,6701180.47,,3267609.0,,,10727747.45,2020.0,Bill Cassidy,False,Male
+Mike_Rogers.jpg,2.3516,Republican,AL-03,100.0,2931555.95,1619046.15,,1080897.01,,,2037556.65,2024.0,Mike Rogers,False,Male
+David_Valadao.jpg,2.3517,Republican,CA-22,6.84,4912595.46,1385491.91,,2214944.0,,,4915498.5,2024.0,David Valadao,False,Male
+Cliff_Bentz.jpg,2.3543,Republican,OR-02,31.09,1133834.48,496890.84,,566551.79,,,749404.44,2024.0,Cliff Bentz,False,Male
+Chris_Van_Hollen.jpg,2.3586,Democrat,Sen. MD,,199912.71,17150.0,,32500.0,,,1885049.08,2016.0,Chris Van Hollen,False,Male
+Scott_Perry.jpg,2.3605,Republican,PA-10,1.26,4528660.87,2399403.15,,548400.0,,,4619860.38,2024.0,Scott Perry,False,Male
+Mike_Levin.jpg,2.3623,Democrat,CA-49,4.35,5679155.07,3801578.57,,978060.62,,,5544869.03,2024.0,Mike Levin,False,Male
+John_Reed.jpg,2.3624,Democrat,Sen. RI,0.0,4028129.87,1908787.27,,1857482.0,,,3984162.01,2020.0,John Reed,False,Male
+Christopher_Coons.jpg,2.364,Democrat,Sen. DE,,7217773.49,4402529.16,,2377637.0,,,6095493.8,2020.0,Christopher Coons,False,Male
+Bill_Hagerty.jpg,2.3664,Republican,Sen. TN,,15772577.38,7015335.68,,1074725.0,,,15717518.79,2020.0,Bill Hagerty,False,Male
+Brendan_Boyle.jpg,2.3694,Democrat,PA-02,42.92,2337216.44,622941.42,,1112299.44,,,843874.24,2024.0,Brendan Boyle,False,Male
+Pete_Ricketts.jpg,2.3714,Republican,Sen. NE,,3607202.77,1038250.83,,1062602.65,,,3562993.09,2026.0,Pete Ricketts,False,Male
+Scott_DesJarlais.jpg,2.3724,Republican,TN-04,43.19,305905.38,148910.0,,153600.0,,,255949.65,2024.0,Scott DesJarlais,False,Male
+Michael_Guest.jpg,2.3737,Republican,MS-03,100.0,925968.2,408962.04,,508797.8,,,439640.66,2024.0,Michael Guest,False,Male
+Brian_Schatz.jpg,2.374,Democrat,Sen. HI,,4719779.73,2190125.2,,1944670.88,,,4856194.11,2022.0,Brian Schatz,False,Male
+Randy_Weber.jpg,2.3747,Republican,TX-14,37.38,1194311.15,637314.8,,497751.0,,,1015634.62,2024.0,Randy Weber,False,Male
+John_Larson.jpg,2.375,Democrat,CT-01,25.03,1542287.58,422505.0,,1044213.68,,,1658028.59,2024.0,John Larson,False,Male
+Michael_Bennet.jpg,2.3774,Democrat,Sen. CO,0.0,22252488.43,12684980.25,,1465011.4,,,23222571.85,2022.0,Michael Bennet,False,Male
+Thomas_Kean.jpg,2.3775,Republican,NJ-07,5.4,6023132.92,3150281.54,,1392832.78,,,6068925.14,2024.0,Thomas Kean,False,Male
+Nathaniel_Moran.jpg,2.3776,Republican,TX-01,100.0,1084376.71,295349.3,,355200.0,,,822175.05,2024.0,Nathaniel Moran,False,Male
+Tracey_Mann.jpg,2.3816,Republican,KS-01,38.27,1523582.68,421777.73,,776188.02,,,867436.85,2024.0,Tracey Mann,False,Female
+Josh_Harder.jpg,2.3825,Democrat,CA-09,3.58,5415539.47,3706674.23,,590024.0,,,4876309.57,2024.0,Josh Harder,False,Male
+Jason_Smith.jpg,2.3841,Republican,MO-08,54.37,6549798.75,1756920.91,,3480068.13,,,4020602.59,2024.0,Jason Smith,False,Male
+Zachary_(Zach)_Nunn.jpg,2.3875,Republican,IA-03,3.83,5809115.93,2142153.43,,2095030.0,,,5857350.2,2024.0,Zachary (Zach) Nunn,False,Male
+Margaret_Hassan.jpg,2.3876,Democrat,Sen. NH,,42232950.66,23792291.36,,3568036.05,,,42242302.89,2022.0,Margaret Hassan,False,Female
+Patrick_Ryan.jpg,2.39,Democrat,NY-18,13.81,8143126.11,5301820.82,,1343070.34,,,8011645.3,2024.0,Patrick Ryan,False,Male
+Jim_Jordan.jpg,2.3924,Republican,OH-04,36.92,13427350.75,4591523.33,,448048.5,,,13625784.66,2024.0,Jim Jordan,False,Male
+Nicolas_LaLota.jpg,2.3961,Republican,NY-01,9.93,4271171.67,1137172.28,,1533118.46,,,3673656.56,2024.0,Nicolas LaLota,False,Male
+Eric_Sorensen.jpg,2.3969,Democrat,IL-17,8.85,5046501.25,2935909.68,,1314865.36,,,4974635.0,2024.0,Eric Sorensen,False,Male
+Gregorio_Casar.jpg,2.4023,Democrat,TX-35,34.73,1116006.32,588875.41,,432017.92,,,908128.59,2024.0,Gregorio Casar,False,Male
+Carol_Miller.jpg,2.407,Republican,WV-01,40.23,1751492.0,574240.97,,1143059.24,,,1725384.9,2024.0,Carol Miller,False,Female
+Todd_Young.jpg,2.4103,Republican,Sen. IN,0.0,0.0,0.0,,0.0,,,0.0,2016.0,Todd Young,False,Male
+Bill_Huizenga.jpg,2.4272,Republican,MI-04,11.71,3128825.74,1236259.26,,1577377.0,,,3121254.39,2024.0,Bill Huizenga,False,Male
+Joe_Courtney.jpg,2.4286,Democrat,CT-02,16.03,1318657.73,442767.51,,651024.37,,,1139652.66,2024.0,Joe Courtney,False,Male
+Susie_Lee.jpg,2.4286,Democrat,NV-03,2.74,6071959.21,3767227.24,,1481185.39,,,5642671.43,2024.0,Susie Lee,False,Female
+Pete_Sessions.jpg,2.4296,Republican,TX-17,32.7,1243303.06,583240.85,,626697.06,,,890481.7,2024.0,Pete Sessions,False,Male
+Andy_Kim.jpg,2.432,Democrat,Sen. NJ,10.52,0.0,0.0,,0.0,,,0.0,2024.0,Andy Kim,False,Male
+Mazie_Hirono.jpg,2.4321,Democrat,Sen. HI,,5046979.66,2515212.17,,1422768.53,,,4637978.27,2024.0,Mazie Hirono,False,Female
+James_Lankford.jpg,2.4356,Republican,Sen. OK,,7319929.72,3617331.75,,2560752.02,,,5810568.75,2022.0,James Lankford,False,Male
+Eric_Swalwell.jpg,2.4357,Democrat,CA-14,35.51,4143083.15,2836257.64,,628032.04,,,4471680.34,2024.0,Eric Swalwell,False,Male
+James_McGovern.jpg,2.44,Democrat,MA-02,35.28,1097317.3,571229.25,,349400.0,,,1070531.65,2024.0,James McGovern,False,Male
+Brad_Finstad.jpg,2.4402,Republican,MN-01,17.11,1975242.85,739804.61,,896584.0,,,1914098.15,2024.0,Brad Finstad,False,Male
+Andrew_Ogles.jpg,2.4462,Republican,TN-05,17.38,986220.73,567039.71,,273729.1,,,1049024.42,2024.0,Andrew Ogles,False,Male
+Melanie_Stansbury.jpg,2.4484,Democrat,NM-01,12.74,1353281.0,752112.92,,339359.0,,,1218912.86,2024.0,Melanie Stansbury,False,Female
+Joni_Ernst.jpg,2.4515,Republican,Sen. IA,,6953112.74,2839124.24,,1526258.88,,,5350947.41,2026.0,Joni Ernst,False,Female
+Mark_Pocan.jpg,2.4547,Democrat,WI-02,40.23,1070480.82,303968.27,,570434.55,,,1060953.72,2024.0,Mark Pocan,False,Male
+Richard_Hudson.jpg,2.4558,Republican,NC-09,18.55,3952795.91,1105277.55,,2019775.0,,,4757025.68,2024.0,Richard Hudson,False,Male
+Lucy_McBath.jpg,2.4567,Democrat,GA-06,49.37,2454303.29,1394263.77,,664754.93,,,2235332.3,2024.0,Lucy McBath,True,Female
+Garland_Barr.jpg,2.4664,Republican,KY-06,26.07,4973206.54,2134303.43,,1877037.26,,,3320901.02,2024.0,Garland Barr,False,Male
+Patrick_Fallon.jpg,2.4682,Republican,TX-04,36.77,799721.08,296432.95,,364743.88,,,397232.3,2024.0,Patrick Fallon,False,Male
+Deb_Fischer.jpg,2.474,Republican,Sen. NE,,8687977.41,3121238.74,,3313980.0,,,9174382.48,2024.0,Deb Fischer,False,Female
+Lori_Trahan.jpg,2.4778,Democrat,MA-03,47.86,1766479.2,1082467.26,,619100.01,,,1178827.41,2024.0,Lori Trahan,False,Female
+Lois_Frankel.jpg,2.4827,Democrat,FL-22,9.91,1887170.43,1181200.88,,568363.64,,,2245556.41,2024.0,Lois Frankel,False,Female
+Teresa_Leger_Fernandez.jpg,2.4864,Democrat,NM-03,12.57,2123599.55,1465783.83,,344450.0,,,1748502.0,2024.0,Teresa Leger Fernandez,False,Female
+Rick_Larsen.jpg,2.4893,Democrat,WA-02,28.06,2450006.13,834754.26,,1468800.0,,,2462884.63,2024.0,Rick Larsen,False,Male
+Mario_Diaz-Balart.jpg,2.5017,Republican,FL-26,41.83,2363025.68,1255870.97,,1071750.0,,,1823215.18,2024.0,Mario Diaz-Balart,False,Male
+John_Cornyn.jpg,2.5042,Republican,Sen. TX,,34375760.99,13757022.28,,3862698.85,,,36654082.2,2020.0,John Cornyn,False,Male
+Austin_Scott.jpg,2.5103,Republican,GA-08,37.83,1239044.5,511477.63,,657150.0,,,989842.4,2024.0,Austin Scott,False,Male
+Jay_Obernolte.jpg,2.5154,Republican,CA-23,20.28,1532906.86,508233.71,,985223.72,,,905220.42,2024.0,Jay Obernolte,False,Male
+Diana_DeGette.jpg,2.5156,Democrat,CO-01,54.97,1103161.98,353966.98,,698408.54,,,1182532.98,2024.0,Diana DeGette,False,Female
+Betty_McCollum.jpg,2.5166,Democrat,MN-04,34.73,1789789.09,1000206.89,,689250.0,,,1542549.43,2024.0,Betty McCollum,False,Female
+Chip_Roy.jpg,2.5278,Republican,TX-21,25.79,2899549.54,1652798.37,,179250.0,,,1870955.92,2024.0,Chip Roy,False,Male
+Eli_Crane.jpg,2.53,Republican,AZ-02,8.97,8559239.47,3774455.78,,114700.0,,,8308125.11,2024.0,Eli Crane,False,Female
+Sheldon_Whitehouse.jpg,2.5364,Democrat,Sen. RI,,6826216.9,4459687.33,,942755.0,,,6329588.99,2024.0,Sheldon Whitehouse,False,Male
+Mike_Lee.jpg,2.5365,Republican,Sen. UT,4.35,12718632.13,5974114.64,,2176611.45,,,12110014.94,2022.0,Mike Lee,False,Male
+Morgan_McGarvey.jpg,2.538,Democrat,KY-03,23.91,2184235.62,1100061.72,,649084.0,,,1141875.02,2024.0,Morgan McGarvey,False,Male
+Nicholas_Langworthy.jpg,2.5455,Republican,NY-23,29.82,1931075.63,823726.31,,856663.5,,,927737.09,2024.0,Nicholas Langworthy,False,Male
+Cindy_Hyde-Smith.jpg,2.5539,Republican,Sen. MS,0.0,4524265.98,2284974.5,,1165100.0,,,2437914.42,2026.0,Cindy Hyde-Smith,False,Female
+Marlin_Stutzman.jpg,2.5553,Republican,IN-03,33.63,0.0,0.0,,0.0,,,0.0,2024.0,Marlin Stutzman,False,Male
+Janice_Schakowsky.jpg,2.5558,Democrat,IL-09,36.78,1557667.59,895800.66,,503401.41,,,1610398.83,2024.0,Janice Schakowsky,False,Female
+Doris_Matsui.jpg,2.5626,Democrat,CA-07,33.5,1239231.82,338267.59,,872251.38,,,1113903.11,2024.0,Doris Matsui,False,Female
+Jeanne_Shaheen.jpg,2.5704,Democrat,Sen. NH,,19891142.6,11016178.26,,2608515.04,,,18861333.62,2020.0,Jeanne Shaheen,False,Female
+Jared_Golden.jpg,2.5716,Democrat,ME-02,0.67,7943838.27,5129958.2,,1003326.0,,,7851798.65,2024.0,Jared Golden,False,Male
+Ruben_Gallego.jpg,2.573,Democrat,Sen. AZ,,0.0,0.0,,0.0,,,0.0,2024.0,Ruben Gallego,False,Male
+Christopher_Murphy.jpg,2.5767,Democrat,Sen. CT,54.77,15318771.16,9911216.5,,62525.0,,,14576713.35,2024.0,Christopher Murphy,False,Male
+Cynthia_Lummis.jpg,2.5771,Republican,Sen. WY,,3003787.92,1057643.5,,807575.5,,,3037813.16,2020.0,Cynthia Lummis,False,Female
+Blake_Moore.jpg,2.5781,Republican,UT-01,31.06,2633423.21,947740.88,,1467000.0,,,1565444.38,2024.0,Blake Moore,False,Male
+Shelley_Capito.jpg,2.5813,Republican,Sen. WV,,5756397.58,2261127.5,,2719600.0,,,3967985.79,2020.0,Shelley Capito,False,Female
+Susan_Collins.jpg,2.583,Republican,Sen. ME,26.1,30783433.93,19311552.26,,3355788.36,,,30417004.64,2020.0,Susan Collins,False,Female
+Ernest_Gonzales.jpg,2.5834,Republican,TX-23,24.59,5949591.43,1927668.1,,1533066.12,,,4844992.33,2024.0,Ernest Gonzales,False,Male
+Grace_Meng.jpg,2.5848,Democrat,NY-06,21.62,2097459.33,1473998.51,,595050.0,,,1836399.64,2024.0,Grace Meng,False,Female
+Jon_Ossoff.jpg,2.5868,Democrat,Sen. GA,,31605071.08,10414255.52,,372353.08,,,31212595.64,2018.0,Jon Ossoff,False,Male
+Deborah_Ross.jpg,2.5941,Democrat,NC-02,34.65,1930246.07,1024410.38,,778045.13,,,1662060.04,2024.0,Deborah Ross,False,Female
+Kevin_Kiley.jpg,2.5971,Independent,CA-03,10.93,4266158.4,2279030.65,,650722.34,,,3924153.82,2024.0,Kevin Kiley,False,Male
+Marsha_Blackburn.jpg,2.6007,Republican,Sen. TN,,0.0,0.0,,0.0,,,0.0,2018.0,Marsha Blackburn,False,Female
+Henry_Cuellar.jpg,2.6052,Democrat,TX-28,5.59,2492808.62,1243612.88,,1181408.53,,,2489675.05,2024.0,Henry Cuellar,False,Male
+Russell_Fry.jpg,2.6068,Republican,SC-07,29.96,1511709.79,937384.14,,490945.0,,,1160265.45,2024.0,Russell Fry,False,Male
+Nicole_(Nikki)_Budzinski.jpg,2.6074,Democrat,IL-13,16.23,4337253.92,2358859.3,,1611074.8,,,2594263.83,2024.0,Nicole (Nikki) Budzinski,False,Female
+Tina_Smith.jpg,2.6077,Democrat,Sen. MN,,3052407.72,1395810.02,,492249.0,,,3560428.66,2026.0,Tina Smith,False,Female
+Adrian_Smith.jpg,2.6145,Republican,NE-03,60.84,1996681.41,448443.0,,1457609.26,,,1982984.46,2024.0,Adrian Smith,False,Male
+Sylvia_Garcia.jpg,2.6148,Democrat,TX-29,30.58,938007.37,210122.34,,721070.71,,,950725.15,2024.0,Sylvia Garcia,False,Female
+Tom_Cotton.jpg,2.6173,Republican,Sen. AR,,12990411.57,4276328.37,,1755120.0,,,6846753.13,2020.0,Tom Cotton,False,Male
+Haley_Stevens.jpg,2.618,Democrat,MI-11,18.61,2662469.11,1325997.78,,1187740.7,,,1915716.8,2024.0,Haley Stevens,False,Female
+Victoria_Spartz.jpg,2.6324,Republican,IN-05,18.58,1982203.38,590385.0,,196150.0,,,3300531.66,2024.0,Victoria Spartz,False,Female
+Suzanne_Bonamici.jpg,2.6348,Democrat,OR-01,40.53,936780.9,349135.0,,526600.01,,,1016577.72,2024.0,Suzanne Bonamici,False,Female
+Virginia_Foxx.jpg,2.6405,Republican,NC-05,18.95,2376260.8,1450270.72,,872381.8,,,1978017.91,2024.0,Virginia Foxx,False,Female
+Kathy_Castor.jpg,2.6435,Democrat,FL-14,15.36,1166739.26,429731.14,,640313.16,,,1290979.28,2024.0,Kathy Castor,False,Female
+Jacky_Rosen.jpg,2.6473,Democrat,Sen. NV,,52192355.94,23626322.75,,3580223.77,,,50590450.0,2024.0,Jacky Rosen,False,Male
+Tammy_Baldwin.jpg,2.6518,Democrat,Sen. WI,,0.0,0.0,,0.0,,,0.0,2012.0,Tammy Baldwin,False,Female
+Michael_Lawler.jpg,2.6541,Republican,NY-17,6.08,8387801.92,3336286.22,,2326002.96,,,8256895.05,2024.0,Michael Lawler,False,Male
+Tammy_Duckworth.jpg,2.6551,Democrat,Sen. IL,0.0,18970642.88,7449910.33,,1908676.0,,,18525664.81,2022.0,Tammy Duckworth,False,Female
+Valerie_Hoyle.jpg,2.6565,Democrat,OR-04,7.77,2665016.82,1159435.89,,1174684.99,,,2615674.91,2024.0,Valerie Hoyle,False,Female
+Chris_Pappas.jpg,2.6587,Democrat,NH-01,7.84,4069100.41,2463918.41,,1277252.31,,,3774742.48,2024.0,Chris Pappas,False,Male
+Claudia_Tenney.jpg,2.6604,Republican,NY-24,29.7,2995402.57,1019785.95,,1202564.09,,,2701849.55,2024.0,Claudia Tenney,False,Female
+Seth_Magaziner.jpg,2.6607,Democrat,RI-02,16.76,2040391.32,1117014.99,,748354.21,,,1204049.12,2024.0,Seth Magaziner,False,Male
+Chrissy_Houlahan.jpg,2.6701,Democrat,PA-06,12.4,2502687.77,1167337.56,,917523.99,,,2054769.4,2024.0,Chrissy Houlahan,False,Female
+Lance_Gooden.jpg,2.674,Republican,TX-05,28.17,1136643.85,387614.0,,591825.63,,,889505.17,2024.0,Lance Gooden,False,Male
+Mike_Johnson.jpg,2.6759,Republican,LA-04,71.64,19867069.39,5450185.48,,1795400.0,,,19499271.29,2024.0,Mike Johnson,False,Male
+Debbie_Wasserman_Schultz.jpg,2.6916,Democrat,FL-25,8.96,2896300.36,1938134.24,,795500.0,,,2621370.79,2024.0,Debbie Wasserman Schultz,False,Female
+Patty_Murray.jpg,2.7033,Democrat,Sen. WA,,20425812.41,9945806.61,,3465828.26,,,23588816.44,2022.0,Patty Murray,False,Female
+Joshua_Hawley.jpg,2.7078,Republican,Sen. MO,,27468286.42,9934065.64,,537382.21,,,27645538.67,2024.0,Joshua Hawley,False,Male
+Lisa_McClain.jpg,2.7179,Republican,MI-09,37.26,1968688.95,749927.23,,955043.27,,,2278334.66,2024.0,Lisa McClain,False,Female
+Dina_Titus.jpg,2.7315,Democrat,NV-01,7.51,2436548.88,1201610.79,,1031580.45,,,2454387.4,2024.0,Dina Titus,False,Female
+Nancy_Mace.jpg,2.7345,Republican,SC-01,16.64,3481911.88,731296.8,,593500.0,,,3028236.46,2024.0,Nancy Mace,False,Female
+Bryan_Steil.jpg,2.7423,Republican,WI-01,10.19,5618110.81,2035153.24,,2080080.54,,,4910592.51,2024.0,Bryan Steil,False,Male
+Young_Kim.jpg,2.7488,Republican,CA-40,10.52,9244755.74,3736894.53,,2141198.3,,,7906735.89,2024.0,Young Kim,False,Female
+Catherine_Cortez_Masto.jpg,2.7595,Democrat,Sen. NV,,67150988.76,34587361.9,,3460434.49,,,64370360.54,2022.0,Catherine Cortez Masto,False,Female
+Julia_Letlow.jpg,2.7778,Republican,LA-05,36.91,2613337.93,954702.25,,1053581.49,,,2054171.08,2024.0,Julia Letlow,False,Female
+Elissa_Slotkin.jpg,2.7847,Democrat,Sen. MI,,708162.35,358529.0,,16000.0,,,836582.18,2024.0,Elissa Slotkin,False,Female
+Nikema_Williams.jpg,2.7855,Democrat,GA-05,71.36,1003637.94,329526.85,,592323.06,,,994463.42,2024.0,Nikema Williams,True,Unknown
+Judy_Chu.jpg,2.7863,Democrat,CA-28,29.86,1915612.32,1127033.76,,721700.0,,,1660999.97,2024.0,Judy Chu,False,Female
+Maria_Salazar.jpg,2.7917,Republican,FL-27,20.75,3230463.98,722721.03,,999203.48,,,1849517.0,2024.0,Maria Salazar,False,Female
+Robert_Menendez.jpg,2.7937,Democrat,NJ-08,24.54,2384982.94,1545882.49,,822382.79,,,2463492.82,2024.0,Robert Menendez,False,Male
+Andrea_Salinas.jpg,2.7962,Democrat,OR-06,6.85,5395319.72,3016336.89,,1456803.31,,,5340129.58,2024.0,Andrea Salinas,False,Female
+Michelle_Fischbach.jpg,2.802,Republican,MN-07,41.05,2016031.04,566658.02,,1064450.0,,,1615955.09,2024.0,Michelle Fischbach,False,Female
+Brittany_Pettersen.jpg,2.8135,Democrat,CO-07,14.18,2487377.12,973981.33,,1257586.74,,,1934844.96,2024.0,Brittany Pettersen,False,Female
+Angie_Craig.jpg,2.8201,Democrat,MN-02,13.46,8288031.44,4818424.11,,2245654.82,,,8295355.52,2024.0,Angie Craig,False,Female
+Katie_Britt.jpg,2.8222,Republican,Sen. AL,,11452928.7,8388238.08,,1605560.0,,,9744197.22,2022.0,Katie Britt,False,Female
+Lauren_Boebert.jpg,2.8263,Republican,CO-04,11.6,4822754.48,2001050.36,,255887.8,,,5434885.03,2024.0,Lauren Boebert,False,Female
+Frank_Mrvan.jpg,2.8455,Democrat,IN-01,8.49,3196274.92,1637693.69,,1179603.49,,,3162106.15,2024.0,Frank Mrvan,False,Male
+Katherine_Cammack.jpg,2.8517,Republican,FL-03,23.22,2647816.47,924364.21,,970500.02,,,2131667.9,2024.0,Katherine Cammack,False,Female
+Jill_Tokuda.jpg,2.8604,Democrat,HI-02,33.52,989460.69,598059.77,,316718.53,,,706756.02,2024.0,Jill Tokuda,False,Female
+Becca_Balint.jpg,2.8667,Democrat,VT-00,30.63,1394864.27,805423.35,,365631.04,,,1280658.84,2024.0,Becca Balint,False,Female
+Jake_Auchincloss.jpg,2.8762,Democrat,MA-04,42.75,3517184.83,1994724.41,,510101.0,,,988223.07,2024.0,Jake Auchincloss,False,Male
+Hillary_Scholten.jpg,2.8866,Democrat,MI-03,9.89,5285875.86,3217162.25,,1358251.98,,,4946506.33,2024.0,Hillary Scholten,False,Female
+Beth_Van_Duyne.jpg,2.8949,Republican,TX-24,20.6,3126069.38,803837.57,,1250551.83,,,2264983.71,2024.0,Beth Van Duyne,False,Female
+Diana_Harshbarger.jpg,2.8985,Republican,TN-01,58.69,1930833.49,565059.03,,985847.74,,,1415175.06,2024.0,Diana Harshbarger,False,Female
+Mary_Miller.jpg,2.8989,Republican,IL-15,100.0,1595994.35,596192.47,,153231.11,,,1259724.31,2024.0,Mary Miller,False,Female
+Katherine_Clark.jpg,2.904,Democrat,MA-05,52.38,4984888.62,1750086.41,,2303968.53,,,4766147.78,2024.0,Katherine Clark,False,Female
+Madeleine_Dean.jpg,2.9091,Democrat,PA-04,18.13,1752523.6,675319.14,,917260.0,,,1488677.43,2024.0,Madeleine Dean,False,Female
+Jennifer_Kiggans.jpg,2.9211,Republican,VA-02,3.85,6481317.57,2531721.7,,1628080.0,,,6461350.75,2024.0,Jennifer Kiggans,False,Female
+Amy_Klobuchar.jpg,2.9233,Democrat,Sen. MN,,21873758.67,7889227.51,,1368278.0,,,24027678.25,2024.0,Amy Klobuchar,False,Female
+Marie_Gluesenkamp_Perez.jpg,2.9282,Democrat,WA-03,3.89,11856001.72,7524459.97,,1336649.98,,,11895854.48,2024.0,Marie Gluesenkamp Perez,False,Female
+Elise_Stefanik.jpg,2.9574,Republican,NY-21,23.18,15467577.5,2895131.28,,1076225.96,,,7636448.94,2024.0,Elise Stefanik,False,Female
+Nicole_Malliotakis.jpg,2.9653,Republican,NY-11,26.77,3371724.78,1192842.97,,1265691.12,,,2075796.47,2024.0,Nicole Malliotakis,False,Female
+Kirsten_Gillibrand.jpg,2.97,Democrat,Sen. NY,,0.0,0.0,,0.0,,,0.0,2010.0,Kirsten Gillibrand,False,Female
+Delia_Ramirez.jpg,2.9974,Democrat,IL-03,34.58,1131488.61,561198.25,,401517.97,,,782619.54,2024.0,Delia Ramirez,False,Female
+Chris_Deluzio.jpg,3.0181,Democrat,PA-17,7.75,5064885.7,2902224.03,,1070492.26,,,4733341.86,2024.0,Chris Deluzio,False,Male
+Sara_Jacobs.jpg,3.0188,Democrat,CA-51,21.39,1724533.98,391100.3,,252355.85,,,1737189.1,2024.0,Sara Jacobs,False,Female
+Ashley_Hinson.jpg,3.0241,Republican,IA-02,15.57,5600532.3,2364391.16,,1522306.52,,,3740906.41,2024.0,Ashley Hinson,False,Female
+Maria_Cantwell.jpg,3.0442,Democrat,Sen. WA,,13025509.69,9888247.96,,76800.0,,,12984191.18,2024.0,Maria Cantwell,False,Female
+Stephanie_Bice.jpg,3.2082,Republican,OK-05,21.39,2112846.41,795706.31,,905100.01,,,1648511.94,2024.0,Stephanie Bice,False,Female
+Alexandria_Ocasio-Cortez.jpg,3.2519,Democrat,NY-14,35.93,15299235.57,4264080.61,,44882.58,,,16716492.89,2024.0,Alexandria Ocasio-Cortez,False,Female
+Lizzie_Fletcher.jpg,3.2604,Democrat,TX-07,22.57,2440397.07,862336.64,,949985.75,,,2445442.11,2024.0,Lizzie Fletcher,False,Female
+Laurel_Lee.jpg,3.3395,Republican,FL-15,12.36,2162709.67,541443.36,,811300.0,,,1815179.46,2024.0,Laurel Lee,False,Female
+Erin_Houchin.jpg,3.343,Republican,IN-09,31.67,1723766.0,337191.82,,999500.36,,,1393946.47,2024.0,Erin Houchin,False,Female
+Anna_Luna.jpg,3.5838,Republican,FL-13,9.65,3697834.71,1242914.65,,324324.0,,,3611255.4,2024.0,Anna Luna,False,Female
